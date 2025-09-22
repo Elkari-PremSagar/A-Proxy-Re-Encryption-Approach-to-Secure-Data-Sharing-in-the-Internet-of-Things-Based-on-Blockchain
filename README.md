@@ -29,7 +29,7 @@ This project explores a cutting-edge solution for secure data sharing among IoT 
 ---
 
 
-### 🚀 [A Proxy Re-Encryption Approach to Secure Data Sharing in the Internet of Things Based on Blockchain](https://github.com/nagaripavan/A-Proxy-Re-Encryption-Approach-to-Secure-Data-Sharing-in-the-Internet-of-Things-Based-on-Blockchain)
+### 🚀 [A Proxy Re-Encryption Approach to Secure Data Sharing in the Internet of Things Based on Blockchain](https://github.com/Elkari-PremSagar/A-Proxy-Re-Encryption-Approach-to-Secure-Data-Sharing-in-the-Internet-of-Things-Based-on-Blockchain)
 
 > **Secure, decentralized, and privacy-preserving IoT data sharing using blockchain and proxy re-encryption.**
 >
@@ -42,9 +42,8 @@ This project explores a cutting-edge solution for secure data sharing among IoT 
 
 ## <img src="https://img.icons8.com/ios-filled/24/000000/link--v1.png" width="22"/> Connect with Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/nagaripavan03)
-- 🐦 [Twitter](https://twitter.com/nagaripavan)
-- 🌐 [GitHub Profile](https://github.com/nagaripavan)
+- 💼 [LinkedIn](https://www.linkedin.com/in/prem-sagar-elkari)
+- 🌐 [GitHub Profile](https://github.com/Elkari-PremSagar)
 
 ---
 
